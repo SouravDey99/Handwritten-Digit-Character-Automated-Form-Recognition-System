@@ -550,7 +550,7 @@
     } catch (err) {
       els.cameraVideo.classList.add("hidden");
       els.cameraError.classList.remove("hidden");
-      els.cameraError.textContent = "Camera not accessible. Allow webcam permissions or use Upload / Bulk Upload instead.";
+      els.cameraError.textContent = "Camera not accessible. Allow webcam permissions (or open the direct Space URL if embedded), or use Upload / Bulk Upload instead.";
     }
   }
 
